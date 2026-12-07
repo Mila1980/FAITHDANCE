@@ -39,6 +39,7 @@ export function areConsecutiveBookingSlots(keys: string[]) {
 }
 
 export const bookingAvailability: BookingDate[] = [
+  { label: "Monday, December 7, 2026", date: "2026-12-07", mode: "zoom", hours: "12:15–3:15 PM, 3:45–5:15 PM Central", times: [...halfHours(12 * 60 + 15, 15 * 60 + 15), ...halfHours(15 * 60 + 45, 17 * 60 + 15)], bookedTimes: [] },
   { label: "Sunday, November 15, 2026", date: "2026-11-15", mode: "zoom", hours: "9:00 AM–2:00 PM, 3:00–7:00 PM", times: [...halfHours(9 * 60, 14 * 60), ...halfHours(15 * 60, 19 * 60)], bookedTimes: [] },
   { label: "Sunday, November 22, 2026", date: "2026-11-22", mode: "zoom", hours: "1:30–2:00 PM, 3:00–7:00 PM", times: [...halfHours(13 * 60 + 30, 14 * 60), ...halfHours(15 * 60, 19 * 60)], bookedTimes: [] },
   { label: "Wednesday, November 25, 2026", date: "2026-11-25", mode: "in-person", hours: "8:00 AM–9:00 PM", times: halfHours(8 * 60, 21 * 60), bookedTimes: ["10:00 AM","10:30 AM","2:00 PM","2:30 PM","3:00 PM","3:30 PM","4:00 PM","4:30 PM","5:00 PM","6:30 PM","7:00 PM"] },
