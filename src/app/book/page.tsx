@@ -29,13 +29,6 @@ export default function BookPage() {
         </div>
       </section>
 
-      <section className="booking-review" aria-label="Worship class">
-        <p className="eyebrow">Special group class · Laura Coté</p>
-        <h2>Worship Class · November 29</h2>
-        <p>Sunday, 8:00–9:00 AM · $10 per person</p>
-        <p>Group class registration is separate from private lesson time slots.</p>
-        <a className="button" href="https://buy.stripe.com/3cI14nfs912R7TT7dQ3cc00">Register & pay $10 <span>→</span></a>
-      </section>
       <BookingSlotPicker />
 
       <section className="session-pricing" aria-label="Private lesson prices">
