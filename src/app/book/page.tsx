@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 import { BookingSlotPicker } from "@/components/booking-slot-picker";
 
 export const metadata: Metadata = {
-  title: "Book November Dance Lessons | Zoom & In Person",
-  description: "Book November 2026 private Zoom or in-person dance lessons in 30-minute increments.",
+  title: "Book Dance Lessons | Zoom & In Person",
+  description: "Book private Zoom or in-person dance lessons in 30-minute increments.",
   alternates: { canonical: "/book" },
-  openGraph: { url: "/book", title: "Book November Dance Lessons", description: "Choose available half-hour start times for Zoom and in-person dance lessons." },
+  openGraph: { url: "/book", title: "Book Dance Lessons", description: "Choose available half-hour start times for Zoom and in-person dance lessons." },
 };
 
 export default function BookPage() {
@@ -18,16 +18,11 @@ export default function BookPage() {
       </nav>
 
       <section className="booking-hero">
-        <p className="eyebrow">November 2026 · Private dance lessons</p>
+        <p className="eyebrow">Private dance lessons</p>
         <h1>Book your next<br /><em>dance lesson.</em></h1>
         <p>Choose a 30- or 60-minute Zoom or in-person lesson. Start times are available every half hour, and unavailable times cannot be selected.</p>
         <div className="booking-dates">
-          <div><span>Zoom · Sunday, November 15</span><strong>9 AM–2 PM · 3–7 PM</strong><small>Online</small></div>
-          <div><span>Zoom · Sunday, November 22</span><strong>1:30–2 PM · 3–7 PM</strong><small>Online</small></div>
-          <div><span>In person · Wednesday, November 25</span><strong>8 AM–9 PM</strong><small>Laura Coté</small></div>
-          <div><span>In person · Thursday, November 26</span><strong>8–11 AM</strong><small>Laura Coté</small></div>
-          <div><span>In person · Saturday, November 28</span><strong>8–10 AM · 11 AM–3 PM</strong><small>Laura Coté</small></div>
-          <div><span>In person · Sunday, November 29</span><strong>9–10 AM</strong><small>Laura Coté</small></div>
+          <div><span>Zoom · Monday, December 7</span><strong>12:15–3:15 PM · 3:45–5:15 PM</strong><small>Central time · Online</small></div>
         </div>
         <div className="booking-fit">
           <span>Zoom or in person</span><span>30 or 60 minutes</span><span>One or two dancers</span>
