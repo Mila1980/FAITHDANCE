@@ -26,7 +26,7 @@ export function BookingSlotPicker() {
   const [booked, setBooked] = useState<string[]>([]);
   const [saving, setSaving] = useState(false);
   const [status, setStatus] = useState("");
-  const [sessionType, setSessionType] = useState("zoom-one");
+  const [sessionType, setSessionType] = useState("in-person-one");
   const [selectedDate, setSelectedDate] = useState("");
   const [startKey, setStartKey] = useState("");
   const [lessonBlocks, setLessonBlocks] = useState(1);
@@ -118,13 +118,11 @@ export function BookingSlotPicker() {
             <em>that works.</em>
           </h2>
           <p>
-            Choose a Zoom or in-person lesson date and time, then enter your details to reserve your lesson.
+            Choose an in-person lesson date and time, then enter your details to reserve your lesson.
           </p>
           <label className="booking-session-label">
             Booking type
             <select value={sessionType} onChange={(event) => { setSessionType(event.target.value); setSelectedDate(""); setStartKey(""); setStatus(""); }}>
-              <option value="zoom-one">Zoom lesson: one dancer</option>
-              <option value="zoom-two">Zoom lesson: two dancers</option>
               <option value="in-person-one">In-person lesson: one dancer</option>
               <option value="in-person-two">In-person lesson: two dancers</option>
             </select>

@@ -20,15 +20,24 @@ export default function BookPage() {
       <section className="booking-hero">
         <p className="eyebrow">Private dance lessons</p>
         <h1>Book your next<br /><em>dance lesson.</em></h1>
-        <p>Choose a 30- or 60-minute Zoom or in-person lesson. Start times are available every half hour, and unavailable times cannot be selected.</p>
+        <p>Choose a 30- or 60-minute in-person lesson. Start times are available every half hour, and unavailable times cannot be selected.</p>
         <div className="booking-dates">
-          <div><span>Zoom · Monday, December 7</span><strong>12:15–3:15 PM · 3:45–5:15 PM</strong><small>Central time · Online</small></div>
+          <div><span>In person · Wednesday, December 23</span><strong>9–11 AM · 12–3 PM</strong><small>Central time · Laura Coté</small></div>
+          <div><span>In person · Sunday, December 27</span><strong>10 AM–3 PM</strong><small>Central time · Laura Coté</small></div>
+          <div><span>In person · Monday, December 28</span><strong>8–11 AM · 12–1 PM</strong><small>Central time · Laura Coté</small></div>
         </div>
         <div className="booking-fit">
-          <span>Zoom or in person</span><span>30 or 60 minutes</span><span>One or two dancers</span>
+          <span>In person at Laura Coté</span><span>30 or 60 minutes</span><span>One or two dancers</span>
         </div>
       </section>
 
+      <section className="booking-review" id="worship-class" aria-label="Worship class">
+        <p className="eyebrow">Special group class · Laura Coté</p>
+        <h2>Worship Class · December 27</h2>
+        <p>Sunday, 8:00–9:00 AM · $10 per person</p>
+        <p>Group class registration is separate from private lesson time slots.</p>
+        <a className="button" href="https://buy.stripe.com/3cI14nfs912R7TT7dQ3cc00">Register &amp; pay $10 <span>→</span></a>
+      </section>
       <BookingSlotPicker />
 
       <section className="session-pricing" aria-label="Private lesson prices">

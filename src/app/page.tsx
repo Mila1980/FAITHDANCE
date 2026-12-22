@@ -37,11 +37,11 @@ export default function Home() {
 
       <section className="home-booking-banner" aria-label="Upcoming private lessons">
         <div>
-          <p className="eyebrow">November dance lessons</p>
-          <h2>Upcoming lessons<br /><em>Zoom &amp; in person</em></h2>
-          <p><strong>Zoom:</strong> November 15 · 9 AM–2 PM &amp; 3–7 PM; November 22 · 1:30–2 PM &amp; 3–7 PM</p>
-          <p><strong>In person at Laura Coté:</strong> November 25 · 8 AM–9 PM; November 26 · 8–11 AM; November 28 · 8–10 AM &amp; 11 AM–3 PM; November 29 · 9–10 AM</p>
-          <p>Private lessons start every 30 minutes. Choose your lesson type and available time.</p>
+          <p className="eyebrow">December dance lessons</p>
+          <h2>Upcoming lessons<br /><em>In person</em></h2>
+          <p><strong>In person at Laura Coté:</strong> December 23 · 9–11 AM &amp; 12–3 PM; December 27 · 10 AM–3 PM; December 28 · 8–11 AM &amp; 12–1 PM</p>
+          <p><strong>Worship class:</strong> Sunday, December 27 · 8–9 AM · $10 per person. <Link href="/book#worship-class">Register for worship class</Link></p>
+          <p>Private lessons start every 30 minutes. Choose your available time.</p>
         </div>
         <Link className="button" href="/book">Choose a time <span>→</span></Link>
       </section>

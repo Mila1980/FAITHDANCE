@@ -12,7 +12,7 @@ async function sendPaidBookingEmails(booking: { name: string; email: string; pho
   const isWorship = booking.session_type === "worship-class";
   const isZoom = booking.session_type.startsWith("zoom-");
   const details = isWorship
-    ? "Sunday Worship Dance Class<br>Sunday, August 30 · 8:00–9:00 AM<br>Laura Cote School of Dance · $10"
+    ? "Sunday Worship Dance Class<br>Sunday, December 27 · 8:00–9:00 AM<br>Laura Cote School of Dance · $10"
     : `${isZoom ? "Private Zoom lesson<br>" : ""}${(booking.requested_slots ?? []).map((slot) => safe(slot.label)).join("<br>")}`;
   const resend = new Resend(key);
   try { await Promise.all([
