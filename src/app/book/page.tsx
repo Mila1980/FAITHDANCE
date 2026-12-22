@@ -24,7 +24,7 @@ export default function BookPage() {
         <div className="booking-dates">
           <div><span>In person · Wednesday, December 23</span><strong>9–11 AM</strong><small>Central time · Laura Coté</small></div>
           <div><span>In person · Sunday, December 27</span><strong>11 AM–3 PM</strong><small>Central time · Laura Coté</small></div>
-          <div><span>In person · Monday, December 28</span><strong>8–10 AM · 10:30–11 AM</strong><small>Central time · Laura Coté</small></div>
+          <div><span>In person · Monday, December 28</span><strong>8–10 AM · 10:30–11 AM · 12–1 PM</strong><small>Central time · Laura Coté</small></div>
         </div>
         <div className="booking-fit">
           <span>In person at Laura Coté</span><span>30 or 60 minutes</span><span>One or two dancers</span>
