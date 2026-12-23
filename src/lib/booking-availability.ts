@@ -41,7 +41,7 @@ export function areConsecutiveBookingSlots(keys: string[]) {
 export const bookingAvailability: BookingDate[] = [
   { label: "Wednesday, December 23, 2026", date: "2026-12-23", mode: "in-person", hours: "9:00–11:00 AM", times: halfHours(9 * 60, 15 * 60), bookedTimes: ["11:00 AM", "11:30 AM", "12:00 PM", "12:30 PM", "1:00 PM", "1:30 PM", "2:00 PM", "2:30 PM"] },
   { label: "Sunday, December 27, 2026", date: "2026-12-27", mode: "in-person", hours: "11:00 AM–3:00 PM", times: halfHours(9 * 60, 15 * 60), bookedTimes: ["9:00 AM", "9:30 AM", "10:00 AM", "10:30 AM"] },
-  { label: "Monday, December 28, 2026", date: "2026-12-28", mode: "in-person", hours: "8:00–10:00 AM, 10:30–11:00 AM, 12:00–1:00 PM", times: halfHours(8 * 60, 13 * 60), bookedTimes: ["10:00 AM", "11:00 AM", "11:30 AM"] },
+  { label: "Monday, December 28, 2026", date: "2026-12-28", mode: "in-person", hours: "8:00–10:00 AM, 12:00–1:00 PM", times: halfHours(8 * 60, 13 * 60), bookedTimes: ["10:00 AM", "10:30 AM", "11:00 AM", "11:30 AM"] },
 ];
 
 export const validBookingSlotKeys = bookingAvailability.flatMap((day) =>

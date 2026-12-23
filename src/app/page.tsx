@@ -39,7 +39,7 @@ export default function Home() {
         <div>
           <p className="eyebrow">December dance lessons</p>
           <h2>Upcoming lessons<br /><em>In person</em></h2>
-          <p><strong>In person at Laura Coté:</strong> December 23 · 9–11 AM; December 27 · 11 AM–3 PM; December 28 · 8–10 AM, 10:30–11 AM &amp; 12–1 PM</p>
+          <p><strong>In person at Laura Coté:</strong> December 23 · 9–11 AM; December 27 · 11 AM–3 PM; December 28 · 8–10 AM &amp; 12–1 PM</p>
           <p><strong>Worship class:</strong> Sunday, December 27 · 8–9 AM · $10 per person. <Link href="/book#worship-class">Register for worship class</Link></p>
           <p>Private lessons start every 30 minutes. Choose your available time.</p>
         </div>
